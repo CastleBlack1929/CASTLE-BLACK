@@ -366,7 +366,7 @@ const MONTHLY_MARGIN_BY_YEAR = {
     septiembre: 3.84,
     octubre: 4.12,
     noviembre: -1.21,
-    diciembre: 0.43
+    diciembre: 0.45
   }
 };
 
