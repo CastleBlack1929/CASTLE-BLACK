@@ -1,4 +1,5 @@
 const movimientosData = [
+  {"username": "dsgc2003", "cliente": "003", "recibo": "163", "fecha": "12/03/26", "year": 2026, "socio": "DAVID SANTIAGO GONZALEZ", "cedula": "1000474798", "cantidad": 1100000.0, "tipo": "COP", "tasa": 3519.0, "cambio": 312.61},
   {"username": "MATRIX", "cliente": "A", "recibo": "162", "fecha": "12/01/26", "year": 2026, "socio": "CASTLE BLACK", "cedula": "-", "cantidad": 604680.0, "tipo": "COP", "tasa": 3438.0, "cambio": 175.91},
   {"username": "GCC2007", "cliente": "025", "recibo": "161", "fecha": "11/25/26", "year": 2026, "socio": "GABRIELA CHACON CUEVAS", "cedula": "1014206942", "cantidad": 355000.0, "tipo": "COP", "tasa": 3552.0, "cambio": 99.94},
   {"username": "GCC2007", "cliente": "025", "recibo": "160", "fecha": "11/24/26", "year": 2026, "socio": "GABRIELA CHACON CUEVAS", "cedula": "1014206942", "cantidad": 80000.0, "tipo": "COP", "tasa": 3503.0, "cambio": 22.84},

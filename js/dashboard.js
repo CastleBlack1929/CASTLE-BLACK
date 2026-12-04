@@ -366,7 +366,7 @@ const MONTHLY_MARGIN_BY_YEAR = {
     septiembre: 3.84,
     octubre: 4.12,
     noviembre: -1.21,
-    diciembre: 0.41
+    diciembre: 0.43
   }
 };
 
@@ -2004,7 +2004,8 @@ const LOGO_BLACK_PATH = "img/logo-black.png";
         if (Number.isFinite(marginPct)) {
           const baseTotal = basePrev + aporteMes;
           if (baseTotal !== 0) {
-            margen = marginPct;
+            const margenReal = (g_p / Math.abs(baseTotal)) * 100;
+            margen = Math.abs(margenReal - marginPct) < 0.001 ? marginPct : margenReal;
           }
         }
       }
